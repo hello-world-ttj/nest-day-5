@@ -1,0 +1,60 @@
+<div class="container-fluid p-0">
+  <!-- Carousel -->
+  <div id="homeCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="5000">
+        <img src="/carousel_1.png" class="d-block w-100 carousel-img" alt="Tech Gadgets Banner">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="display-4 fw-bold shadow-text">Upgrade Your Tech</h2>
+          <p class="lead shadow-text">Discover the latest gadgets and exclusive deals.</p>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="5000">
+        <img src="/carousel_2.png" class="d-block w-100 carousel-img" alt="Fashion Banner">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="display-4 fw-bold shadow-text">Elevated Simplicity</h2>
+          <p class="lead shadow-text">Explore our premium minimalist collections.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+
+<div class="container mt-5">
+  <!-- About Us Section -->
+  <section class="about-us text-center mb-5">
+    <h2 class="display-5 fw-bold mb-4">About Us</h2>
+    <p class="lead text-muted mx-auto" style="max-width: 800px;">
+      Welcome to our store. We believe in delivering the highest quality products with an exceptional shopping experience. 
+      From the latest tech gadgets to elevated fashion essentials, our curated collection is designed to inspire your everyday life.
+    </p>
+  </section>
+
+  <hr class="my-5">
+
+  <!-- Featured Products -->
+  <section class="featured-products mb-5">
+    <h2 class="display-5 fw-bold text-center mb-4">Featured Products</h2>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      
+      @for (prod of data; track prod.id) {
+        <div class="col">
+          <app-card [usman]="prod"></app-card>
+        </div>
+      } @empty {
+        <div class="col-12 text-center">
+          <p>No featured products available.</p>
+        </div>
+      }
+
+    </div>
+  </section>
+</div>

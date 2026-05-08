@@ -1,0 +1,18 @@
+<div class="accordion" id="faqAccordion">
+  @for (item of items; track item.title; let i = $index) {
+    <div class="accordion-item border-0 shadow-sm mb-3 rounded overflow-hidden">
+      <h2 class="accordion-header" [id]="'heading' + i">
+        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" [attr.data-bs-target]="'#collapse' + i" aria-expanded="false" [attr.aria-controls]="'collapse' + i">
+          {{ item.title }}
+        </button>
+      </h2>
+      <div [id]="'collapse' + i" class="accordion-collapse collapse" [attr.aria-labelledby]="'heading' + i" data-bs-parent="#faqAccordion">
+        <div class="accordion-body text-muted">
+          {{ item.content }}
+        </div>
+      </div>
+    </div>
+  } @empty {
+    <p>No FAQs available.</p>
+  }
+</div>

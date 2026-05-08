@@ -1,0 +1,30 @@
+/* Carousel image styling */
+.carousel-img {
+    height: 60vh;
+    object-fit: cover;
+    filter: brightness(0.85); /* Slightly darken for text readability */
+}
+
+/* Ensure text on carousel stands out */
+.shadow-text {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* Product Card styling */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 12px;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.product-card .card-img-top {
+    height: 300px;
+    object-fit: contain;
+    background-color: #f8f9fa; /* Light grey to blend with images usually */
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
